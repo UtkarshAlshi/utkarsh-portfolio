@@ -1,6 +1,6 @@
 # December 2026
 
-- Replaced the public resume with the v10 content (no phone number).
+- Replaced the public resume with the v11 content (no phone number).
 - Renamed the feed metrics and credited MedStream Analytics as a team project.
 
 # Final portfolio update — November 2026
